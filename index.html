@@ -1,17 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me</title>
-  </head>
-  <body>
-    <h1>Welcome to My First Webpage!</h1>
-    <h2>About Me</h2>
-    <ul>
-      <li>I like coding</li>
-      <li>I like learning HTML</li>
-    </ul>
-    <a href="https://www.google.com/">Visit Google</a>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Justice Singer, a University of Oregon student interested in business, technology, and international opportunities.">
+  <title>Justice Singer | About Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">JS<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#goals">Goals</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Justice<br><span>Singer.</span></h1>
+        <p class="intro">A University of Oregon student exploring the intersection of business, technology, and new opportunities.</p>
+        <a class="button" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="University of Oregon mascot image">
+        <div class="image-frame">
+          <img src="sample-image.jpg" alt="University of Oregon Duck mascot illustration">
+        </div>
+        <p class="image-caption">GO DUCKS! <span>●</span> UNIVERSITY OF OREGON</p>
+      </div>
+      <div class="hero-note">CURIOUS BY NATURE<br>ALWAYS LEARNING</div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div>
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h2>Learning, building<br>and looking ahead.</h2>
+        </div>
+        <div class="section-copy">
+          <p>I'm Justice, a student at the University of Oregon with an interest in business and how technology can create new possibilities. I enjoy learning new skills, working with other people, and taking on projects that challenge me.</p>
+          <p>I'm especially interested in international business, entrepreneurship, and real estate. I like thinking about how ideas can grow into something useful and make a positive difference.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section interests-section" id="interests">
+      <div class="container">
+        <p class="eyebrow">02 / WHAT I'M INTO</p>
+        <h2>A few of my interests.</h2>
+        <div class="interest-grid">
+          <article class="interest-card"><span class="number">01</span><h3>Business</h3><p>Learning how organizations work, make decisions, and turn ideas into action.</p></article>
+          <article class="interest-card"><span class="number">02</span><h3>Technology</h3><p>Building my skills in coding and exploring how technology shapes everyday life.</p></article>
+          <article class="interest-card"><span class="number">03</span><h3>Community</h3><p>Getting involved, supporting others, and contributing to projects that matter.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section goals-section" id="goals">
+      <div class="container goals-content">
+        <p class="eyebrow">03 / WHAT'S NEXT</p>
+        <h2>Stay curious.<br><span>Keep growing.</span></h2>
+        <p>My goal is to keep learning inside and outside the classroom, gain experience, and build a future that combines business, creativity, and global opportunities.</p>
+        <a class="text-link" href="https://www.uoregon.edu/" target="_blank" rel="noopener noreferrer">Explore the University of Oregon <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><span>JUSTICE SINGER</span><span>ABOUT ME · 2026</span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
 </html>
